@@ -1,0 +1,23 @@
+# Environment
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+
+# Imported repositories
+imported_repos/
+
+# Temporary files
+tmp_*.py
+
+# IDE
+.vscode/
+.idea/
+
+# Python version
+.python-version
